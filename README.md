@@ -1,7 +1,5 @@
 # 🫘 Bohnanza
 
-[한국어](README.ko.md)
-
 The bean-trading card game **Bohnanza** for 2–7 players, playable in the
 browser or the terminal, with friends or against bots. The backend is written
 in Go as literate programs, using **GWEB**. The UI and the program
